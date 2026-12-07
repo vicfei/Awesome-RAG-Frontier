@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-07",
   "repos": {
     "Tencent/WeKnora": {
-      "stars": 38504,
-      "pushed_at": "2026-11-30",
+      "stars": 39041,
+      "pushed_at": "2026-12-07",
       "archived": false
     },
     "infiniflow/ragflow": {
-      "stars": 94936,
-      "pushed_at": "2026-11-30",
+      "stars": 95269,
+      "pushed_at": "2026-12-07",
       "archived": false
     },
     "Cinnamon/kotaemon": {
-      "stars": 25943,
+      "stars": 25945,
       "pushed_at": "2026-07-14",
       "archived": false
     },
     "onyx-dot-app/onyx": {
-      "stars": 33605,
-      "pushed_at": "2026-11-30",
+      "stars": 33704,
+      "pushed_at": "2026-12-07",
       "archived": false
     },
     "vitali87/code-graph-rag": {
-      "stars": 5455,
-      "pushed_at": "2026-11-30",
+      "stars": 5471,
+      "pushed_at": "2026-12-07",
       "archived": false
     },
     "run-llama/rags": {
-      "stars": 6542,
+      "stars": 6545,
       "pushed_at": "2024-04-05",
       "archived": true
     },
@@ -37,227 +37,227 @@
       "archived": true
     },
     "run-llama/llama_index": {
-      "stars": 53084,
-      "pushed_at": "2026-11-26",
+      "stars": 53177,
+      "pushed_at": "2026-12-06",
       "archived": false
     },
     "langchain-ai/langchain": {
-      "stars": 150182,
-      "pushed_at": "2026-11-30",
+      "stars": 150467,
+      "pushed_at": "2026-12-07",
       "archived": false
     },
     "deepset-ai/haystack": {
-      "stars": 27133,
-      "pushed_at": "2026-11-30",
+      "stars": 27176,
+      "pushed_at": "2026-12-07",
       "archived": false
     },
     "OpenBMB/UltraRAG": {
-      "stars": 5760,
-      "pushed_at": "2026-11-30",
+      "stars": 5761,
+      "pushed_at": "2026-12-07",
       "archived": false
     },
     "Marker-Inc-Korea/AutoRAG": {
-      "stars": 6177,
-      "pushed_at": "2026-11-30",
+      "stars": 6731,
+      "pushed_at": "2026-12-07",
       "archived": false
     },
     "SciPhi-AI/R2R": {
-      "stars": 8118,
+      "stars": 8126,
       "pushed_at": "2025-11-07",
       "archived": false
     },
     "NandhaKishorM/laya": {
-      "stars": 36069,
-      "pushed_at": "2026-11-30",
+      "stars": 36225,
+      "pushed_at": "2026-12-05",
       "archived": false
     },
     "jaredpalmer/kev": {
-      "stars": 10175,
-      "pushed_at": "2026-11-25",
+      "stars": 10408,
+      "pushed_at": "2026-12-03",
       "archived": false
     },
     "TheoLeeCJ/SemIf-OpenJev": {
-      "stars": 4988,
+      "stars": 5018,
       "pushed_at": "2026-09-23",
       "archived": false
     },
     "nokia-applied-research/AnyJev": {
-      "stars": 1692,
+      "stars": 1708,
       "pushed_at": "2026-10-21",
       "archived": false
     },
     "HKUDS/LightRAG": {
-      "stars": 40956,
-      "pushed_at": "2026-11-30",
+      "stars": 41062,
+      "pushed_at": "2026-12-07",
       "archived": false
     },
     "microsoft/graphrag": {
-      "stars": 36786,
-      "pushed_at": "2026-11-30",
+      "stars": 36941,
+      "pushed_at": "2026-12-07",
       "archived": false
     },
     "getzep/graphiti": {
-      "stars": 33198,
-      "pushed_at": "2026-11-27",
+      "stars": 33370,
+      "pushed_at": "2026-12-07",
       "archived": false
     },
     "topoteretes/cognee": {
-      "stars": 33737,
-      "pushed_at": "2026-11-30",
+      "stars": 33879,
+      "pushed_at": "2026-12-07",
       "archived": false
     },
     "gusye1234/nano-graphrag": {
-      "stars": 4014,
+      "stars": 4016,
       "pushed_at": "2026-01-27",
       "archived": false
     },
     "microsoft/markitdown": {
-      "stars": 199080,
-      "pushed_at": "2026-11-07",
+      "stars": 200195,
+      "pushed_at": "2026-12-03",
       "archived": false
     },
     "firecrawl/anydoc": {
-      "stars": 23778,
+      "stars": 23887,
       "pushed_at": "2026-11-18",
       "archived": false
     },
     "opendatalab/MinerU": {
-      "stars": 84540,
-      "pushed_at": "2026-11-30",
+      "stars": 84831,
+      "pushed_at": "2026-12-07",
       "archived": false
     },
     "DS4SD/docling": {
-      "stars": 71218,
-      "pushed_at": "2026-11-30",
+      "stars": 71570,
+      "pushed_at": "2026-12-07",
       "archived": false
     },
     "Unstructured-IO/unstructured": {
-      "stars": 15807,
-      "pushed_at": "2026-11-24",
+      "stars": 15823,
+      "pushed_at": "2026-12-06",
       "archived": false
     },
     "StarTrail-org/PixelRAG": {
-      "stars": 11161,
-      "pushed_at": "2026-11-28",
+      "stars": 11443,
+      "pushed_at": "2026-12-03",
       "archived": false
     },
     "vibrantlabsai/ragas": {
-      "stars": 16480,
+      "stars": 16560,
       "pushed_at": "2026-11-14",
       "archived": false
     },
     "confident-ai/deepeval": {
-      "stars": 19734,
-      "pushed_at": "2026-11-30",
+      "stars": 19944,
+      "pushed_at": "2026-12-04",
       "archived": false
     },
     "langfuse/langfuse": {
-      "stars": 38004,
-      "pushed_at": "2026-11-30",
+      "stars": 38309,
+      "pushed_at": "2026-12-07",
       "archived": false
     },
     "Arize-ai/phoenix": {
-      "stars": 12488,
-      "pushed_at": "2026-11-30",
+      "stars": 12571,
+      "pushed_at": "2026-12-07",
       "archived": false
     },
     "NirDiamant/RAG_Techniques": {
-      "stars": 30581,
+      "stars": 30675,
       "pushed_at": "2026-11-02",
       "archived": false
     },
     "langchain-ai/rag-from-scratch": {
-      "stars": 10208,
+      "stars": 10230,
       "pushed_at": "2025-06-26",
       "archived": false
     },
     "jamwithai/production-agentic-rag-course": {
-      "stars": 10431,
+      "stars": 10481,
       "pushed_at": "2026-06-05",
       "archived": false
     },
     "datawhalechina/all-in-rag": {
-      "stars": 13427,
+      "stars": 13566,
       "pushed_at": "2026-11-16",
       "archived": false
     },
     "datawhalechina/llm-universe": {
-      "stars": 14357,
+      "stars": 14380,
       "pushed_at": "2026-11-25",
       "archived": false
     },
     "DataTalksClub/llm-zoomcamp": {
-      "stars": 7795,
-      "pushed_at": "2026-11-26",
+      "stars": 7850,
+      "pushed_at": "2026-12-07",
       "archived": false
     },
     "patchy631/ai-engineering-hub": {
-      "stars": 42195,
+      "stars": 42312,
       "pushed_at": "2026-11-01",
       "archived": false
     },
     "RUC-NLPIR/FlashRAG": {
-      "stars": 3625,
+      "stars": 3627,
       "pushed_at": "2026-11-27",
       "archived": false
     },
     "Shubhamsaboo/awesome-llm-apps": {
-      "stars": 146333,
-      "pushed_at": "2026-11-29",
+      "stars": 147126,
+      "pushed_at": "2026-12-05",
       "archived": false
     },
     "DEEP-PolyU/Awesome-GraphRAG": {
-      "stars": 2686,
+      "stars": 2687,
       "pushed_at": "2026-06-02",
       "archived": false
     },
     "Danielskry/Awesome-RAG": {
-      "stars": 1434,
+      "stars": 1439,
       "pushed_at": "2026-11-23",
       "archived": false
     },
     "jxzhangjhu/Awesome-LLM-RAG": {
-      "stars": 1374,
+      "stars": 1376,
       "pushed_at": "2026-11-26",
       "archived": false
     },
     "lizhe2004/Awesome-LLM-RAG-Application": {
-      "stars": 1663,
+      "stars": 1664,
       "pushed_at": "2026-11-27",
       "archived": false
     },
     "WangRongsheng/awesome-LLM-resources": {
-      "stars": 9115,
+      "stars": 9160,
       "pushed_at": "2026-11-29",
       "archived": false
     },
     "Meirtz/Awesome-Context-Engineering": {
-      "stars": 3342,
+      "stars": 3344,
       "pushed_at": "2026-05-28",
       "archived": false
     },
     "Xnhyacinth/Awesome-LLM-Long-Context-Modeling": {
-      "stars": 2191,
+      "stars": 2194,
       "pushed_at": "2026-11-27",
       "archived": false
     },
     "hymie122/RAG-Survey": {
-      "stars": 1784,
+      "stars": 1785,
       "pushed_at": "2024-08-20",
       "archived": false
     },
     "VectifyAI/jev-doc-search": {
-      "stars": 170,
+      "stars": 171,
       "pushed_at": "2026-10-03",
       "archived": false
     },
     "AbdoslamB/InkDoc": {
       "stars": 63,
-      "pushed_at": "2026-11-05",
+      "pushed_at": "2026-12-01",
       "archived": false
     },
     "p10node/docflare-ai": {
-      "stars": 43,
+      "stars": 45,
       "pushed_at": "2026-11-10",
       "archived": false
     },
@@ -272,7 +272,7 @@
       "archived": false
     },
     "aifabrice/jev-rag": {
-      "stars": 23,
+      "stars": 24,
       "pushed_at": "2026-11-15",
       "archived": false
     },
@@ -282,7 +282,7 @@
       "archived": false
     },
     "ConardLi/rag-skill": {
-      "stars": 727,
+      "stars": 728,
       "pushed_at": "2026-04-25",
       "archived": false
     },
@@ -297,7 +297,7 @@
       "archived": false
     },
     "enowdev/enowx-rag": {
-      "stars": 42,
+      "stars": 43,
       "pushed_at": "2026-10-30",
       "archived": false
     },
